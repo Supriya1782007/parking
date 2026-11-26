@@ -25,4 +25,4 @@ if fee is not None:
     print("Parking Duration:", hours, "hours")
     print("Total Parking Fee: Rs.", fee)
 else:
-    print("Invalid vehicle type")
+    print("Invalid vehicle types")
